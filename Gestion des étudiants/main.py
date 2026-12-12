@@ -1,5 +1,4 @@
 matricules_existants = ["E001", "E002"]
-
 matricule = input("Matricule : ")
 nom = input("Nom : ")
 prenom = input("Prénom : ")
