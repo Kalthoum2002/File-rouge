@@ -52,3 +52,10 @@ while choix != "7":
         print("Au revoir !")
     else:
         print("Choix invalide, entrez un nombre de 1 à 7.")
+        etudiant = {
+    "matricule": "ETU001",
+    "nom": "DIOP",
+    "prenom": "Ali",
+    "age": 20,
+    "filiere": "GELO"
+}
